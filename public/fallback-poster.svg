@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="300" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17122b" />
+      <stop offset="50%" stop-color="#110e1e" />
+      <stop offset="100%" stop-color="#0b0914" />
+    </linearGradient>
+    <linearGradient id="accent" x1="60" y1="120" x2="240" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)" />
+  <circle cx="150" cy="180" r="68" fill="url(#accent)" fill-opacity="0.14" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="2" />
+  <polygon points="136,154 136,206 180,180" fill="#a78bfa" fill-opacity="0.85" />
+  <text x="150" y="292" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" letter-spacing="2">MB UNIVERSE</text>
+  <text x="150" y="316" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">АНИМЕ ОНЛАЙН</text>
+</svg>

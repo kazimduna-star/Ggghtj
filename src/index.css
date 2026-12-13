@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: #09090f;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  /* Prevent iOS Safari zoom when focusing inputs */
+  @media (max-width: 640px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mobile-dark-top {
+  padding-top: max(3.5rem, calc(env(safe-area-inset-top, 0px) + 1rem));
+}
+
+@media (min-width: 768px) {
+  .mobile-dark-top {
+    padding-top: 0.75rem;
+  }
+}
+
+.safe-area-pt {
+  padding-top: max(0.75rem, calc(env(safe-area-inset-top, 0px) + 0.75rem));
+}
+
+@media (display-mode: standalone) {
+  .safe-area-pt {
+    padding-top: max(4rem, calc(env(safe-area-inset-top, 0px) + 1rem));
+  }
+}
+
+.ios-standalone-pt {
+  padding-top: max(4rem, calc(env(safe-area-inset-top, 0px) + 1rem));
+}
+
+.safe-area-pb {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

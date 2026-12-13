@@ -1,0 +1,6 @@
+{
+  "name": "MB UNIVERSE — Смотреть аниме онлайн",
+  "description": "Онлайн-кинотеатр MB UNIVERSE: огромный каталог аниме, онгоинги, озвучки, избранное, история просмотров и AI Сенсей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
